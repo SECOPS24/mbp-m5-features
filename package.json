@@ -1,0 +1,13 @@
+{
+  "name": "mbp-m5-features",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple app showcasing MacBook Pro M5 (2026) features",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
